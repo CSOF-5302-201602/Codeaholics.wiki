@@ -12,4 +12,16 @@ Para lograr una división coherente del repositorio y los laboratorios, los equi
 * Equipo 1: developFSA
 * Equipo 2: developDAJ
 
+# Laboratorios
+
+## Anotaciones y reflexión - 16/08/2016
+
+Documentación: 
+
+* [reflect package](https://docs.oracle.com/javase/7/docs/api/java/lang/reflect/package-summary.html)
+* [reflection tutorial](https://docs.oracle.com/javase/tutorial/reflect/TOC.html)
+* [annotations tutorial](https://docs.oracle.com/javase/tutorial/java/annotations/index.html)
+
+
+
 
