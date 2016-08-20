@@ -14,7 +14,7 @@ Para lograr una división coherente del repositorio y los laboratorios, los equi
 
 # Laboratorios
 
-## Anotaciones y reflexión - 16/08/2016
+## Laboratorio 1 - Anotaciones y reflexión - 16/08/2016
 
 Documentación: 
 
@@ -22,9 +22,22 @@ Documentación:
 * [reflection tutorial](https://docs.oracle.com/javase/tutorial/reflect/TOC.html)
 * [annotations tutorial](https://docs.oracle.com/javase/tutorial/java/annotations/index.html)
 
-## Java Server Faces (JSFs) 30/08/2016
+## Laboratorio 2 - Java Server Faces (JSFs) 30/08/2016
 
 Documentación: 
 
+## Laboratorio 3 – Beans de Sesión 13/09/2016
 
+Documentación: 
 
+## Laboratorio 4 – Entidades JPA 11/10/2016
+
+Documentación: 
+
+## Laboratorio 5 – JTA 25/10/2016
+
+Documentación: 
+
+## Laboratorio 6 – Beans de Mensajería 8/11/2016
+
+Documentación: 
