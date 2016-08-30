@@ -26,6 +26,8 @@ Documentación:
 
 Documentación: 
 
+* [JSF2 tutorial](http://netbeans.org/kb/docs/web/jsf20-intro.html)
+
 ## Laboratorio 3 – Beans de Sesión 13/09/2016
 
 Documentación: 
