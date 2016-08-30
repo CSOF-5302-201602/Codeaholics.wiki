@@ -27,6 +27,7 @@ Documentación:
 Documentación: 
 
 * [JSF2 tutorial](http://netbeans.org/kb/docs/web/jsf20-intro.html)
+* [JavaEE specs](http://www.oracle.com/technetwork/java/javaee/tech/index.html)
 
 ## Laboratorio 3 – Beans de Sesión 13/09/2016
 
