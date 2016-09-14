@@ -33,7 +33,8 @@ Documentación:
 
 Documentación: 
 * https://cursos.virtual.uniandes.edu.co/csof5302/laboratorios/laboratorio-3-beans-de-sesion/
-* [JavaEE Tutorial](http://docs.oracle.com/javaee/6/tutorial/doc/gipmb.html)
+* [JavaEE 6 Tutorial](http://docs.oracle.com/javaee/6/tutorial/doc/gipmb.html)
+* [JavaEE 7 Tutorial](https://docs.oracle.com/javaee/7/tutorial/partentbeans.htm#BNBLR)
 
 ## Laboratorio 4 – Entidades JPA 11/10/2016
 
