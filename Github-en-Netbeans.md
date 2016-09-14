@@ -37,7 +37,9 @@ hs_err_pid*
 
 5. Select all the files of the project, right click -> GIT -> Commit. Here you need to unselect all /nbproject/ files and other which aren´t part of the project such as build.xml files. Fill the commit field and click commit.
 
-6. Ready, your project is ready to your partners. Now coding!!
+6. Slect again all the files project and right click -> GIT -> push.
+
+7. Ready, your project is ready to your partners. Now they can clone easily!!
 
 
 
