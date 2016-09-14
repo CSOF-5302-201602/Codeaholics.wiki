@@ -32,7 +32,7 @@ Documentación:
 ## Laboratorio 3 – Beans de Sesión 13/09/2016
 
 Documentación: 
-
+https://cursos.virtual.uniandes.edu.co/csof5302/laboratorios/laboratorio-3-beans-de-sesion/
 ## Laboratorio 4 – Entidades JPA 11/10/2016
 
 Documentación: 
