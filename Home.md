@@ -39,6 +39,7 @@ Documentación:
 ## Laboratorio 4 – Entidades JPA 11/10/2016
 
 Documentación: 
+* [JavaEE 7 Persitency tutorial](http://docs.oracle.com/javaee/7/tutorial/partpersist.htm#BNBPY)
 
 ## Laboratorio 5 – JTA 25/10/2016
 
